@@ -37,6 +37,27 @@ export const projects = [
     liveUrl: '',
   },
   {
+    slug: 'mini-social-media-platform',
+    title: 'Mini Social Media Platform',
+    description:
+      'A full-stack social media application where users can register and log in, create and delete posts, like and comment on posts, and follow other users from their profiles. Built with Node.js, Express.js, MongoDB, and EJS, with sessions and bcrypt password hashing for authentication.',
+    tags: [
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Mongoose',
+      'EJS',
+      'Express Session',
+      'bcryptjs',
+    ],
+    image: {
+      src: '/images/projects/mini-social-media-platform.svg',
+      alt: 'Illustration of a social media app, with a profile card showing follower counts, a feed of posts with likes and comments, suggested users to follow, and a login form.',
+    },
+    githubUrl: 'https://github.com/Hadia1792004/CodeAlpha_SocialMedia1',
+    liveUrl: '',
+  },
+  {
     slug: 'student-rest-api',
     title: 'Student REST API',
     description:
