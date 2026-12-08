@@ -3,6 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hadia Hassan | Aspiring Full Stack Web Developer</title>
     <meta
@@ -10,6 +12,14 @@
       content="Portfolio of Hadia Hassan, a BS Computer Engineering Technology student at International Islamic University Islamabad and aspiring full stack web developer."
     />
     <link rel="canonical" href="https://hadia-portfolio2.vercel.app/" />
+    <!-- The hero image is the largest thing on screen, so start loading it before the JS runs. -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/svg+xml"
+      href="/images/engineering-workspace.svg"
+      fetchpriority="high"
+    />
     <meta
       name="theme-color"
       media="(prefers-color-scheme: light)"

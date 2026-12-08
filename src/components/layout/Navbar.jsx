@@ -15,13 +15,14 @@ function Navbar() {
   const menuButtonRef = useRef(null)
   const { pathname } = useLocation()
   const activeId = useActiveSection(sectionIds, pathname)
-  const [isScrolled, setIsScrolled] = useState(() => window.scrollY > 8)
+  const [isScrolled, setIsScrolled] = useState(false)
 
   useEffect(() => {
     function updateScrolled() {
       setIsScrolled(window.scrollY > 8)
     }
 
+    updateScrolled()
     window.addEventListener('scroll', updateScrolled, { passive: true })
     return () => window.removeEventListener('scroll', updateScrolled)
   }, [])
