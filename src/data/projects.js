@@ -1,6 +1,6 @@
 // Images are in public/images/projects and use a 16:9 ratio, such as 1280x720.
-// These are illustrations of each project's concept, not screenshots, and their alt text
-// says so. When adding a real screenshot, describe it as one in the alt text.
+// Most are illustrations of the project's concept rather than screenshots, and their alt
+// text says so. Real screenshots (such as DecodeLabs) are described as screenshots.
 // Buttons only appear for links that are filled in, so leave unknown links empty.
 export const projects = [
   {
@@ -71,28 +71,16 @@ export const projects = [
     liveUrl: '',
   },
   {
-    slug: 'banking-website',
-    title: 'Banking Website',
+    slug: 'decodelabs-landing-page',
+    title: 'DecodeLabs Landing Page',
     description:
-      'A web development project demonstrating banking-related website interfaces.',
-    tags: ['Web Development'],
+      'A responsive software company landing page built during my DecodeLabs web development internship. It has a sticky navigation bar with smooth scrolling, services, portfolio, and testimonial sections, animated statistics counters, scroll-reveal animations, a contact form, and a back-to-top button.',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
     image: {
-      src: '/images/projects/banking-website.svg',
-      alt: 'Illustration of an online banking dashboard, with a bank card, charts, a list of transactions, and a security shield.',
+      src: '/images/projects/decodelabs-landing-page.webp',
+      alt: 'Screenshot of the DecodeLabs landing page, showing the navigation bar, the headline "Build Modern Digital Solutions For Your Business", and an illustration of a developer at a desk.',
     },
-    githubUrl: '',
-    liveUrl: '',
-  },
-  {
-    slug: 'attendance-management-system',
-    title: 'Attendance Management System',
-    description: 'An academic project for managing attendance records.',
-    tags: ['Academic Project'],
-    image: {
-      src: '/images/projects/attendance-management-system.svg',
-      alt: 'Illustration of an attendance tracking dashboard, with a calendar of marked days, a progress ring, and a list of people with check marks.',
-    },
-    githubUrl: '',
-    liveUrl: '',
+    githubUrl: 'https://github.com/Hadia1792004/DecodeLabs-Project-2',
+    liveUrl: 'https://hadia1792004.github.io/DecodeLabs-Project-2/',
   },
 ]
