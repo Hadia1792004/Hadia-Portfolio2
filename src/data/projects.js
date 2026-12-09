@@ -23,6 +23,28 @@ export const projects = [
     githubUrl: 'https://github.com/Hadia1792004/Silent-Voice-FYP2',
     liveUrl: '',
   },
+
+{
+  slug: 'penny-pilot',
+  title: 'Penny-Pilot',
+  description:
+    'An offline-first personal expense tracker for Android that helps users manage income, expenses, budgets, and financial reports. Built with React Native, Expo, TypeScript, and SQLite, with Firebase support for account authentication and cloud sync.',
+  tags: [
+    'React Native',
+    'Expo',
+    'TypeScript',
+    'SQLite',
+    'Firebase',
+    'Android',
+  ],
+  image: {
+    src: '/images/projects/penny-pilot.svg',
+    alt: 'Illustration of a personal finance mobile app showing income, expenses, budget tracking, and financial summaries.',
+  },
+  githubUrl: 'https://github.com/Hadia1792004/penny-pilot',
+  liveUrl: '',
+},
+
   {
     slug: 'techhub-store',
     title: 'TechHub Store',
